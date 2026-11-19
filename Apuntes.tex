@@ -1041,4 +1041,93 @@
         \\
         \\
         $P[a,b] = b-a$    $0 \le a \le b \le 1$ ...(1.1.7)
+
+        \section{Clase 9}
+        \subsection{3.3 Movimiento Browniano}
+        \textbf{3.3.1 Definición del movimiento Browniano}
+        El movimiento Browniano es el límite de una caminata aleatoria escalada $w^{(n)}(t)$ de (3.2.7) cuando $n \rightarrow \infty$.
+        \\
+        \textbf{Definición 3.3.1.} Sea $(\Omega, \mathcal{F},\mathcal{R})$ un espacio de probabilidades. Para cada $\omega \in \Omega$, suponga que existe una
+        función continua $W^{(n)}(t)$ de $t \ge 0$ que satisface $w(0) = 0$ y que depende de $\omega$. Entonces $\omega(t), t \ge 0$ es un movimiento Browniano si para toda
+        $0= z_0 < t_1 < ... < t_n$ incrementos
+        \\
+        \\
+        $w(t_1) = w(t_1) - w(t_0), w(t_2) - w(t_1), ..., w(t_m) - w(t_{m-1})$ ...(3.3.1) 
+        \\
+        \\
+        son independientes y cada uno de estos incrementos está normalmente distribuído con
+        \\
+        \\
+        $E[w(t_{i+1}) - w(t_i)] = 0$ ...(3.3.2)
+        \\
+        \\
+        $Var[w(t_{i+1}) - w(t_i)] = t_{i+1} - t_i$ ...(3.3.3)
+        \\
+        \\
+        La distribución de los incrementos Brownianos en (3.3.1) puede ser especificada al especificar la densisas conjunta de la función generada de momentos conjunta de la
+        variable aleatoria $w(t_1), w(t_2), ..., w(t_n)$.
+        \\
+        \textbf{Teorema 3.3.2 Caracterización alternativa del movimiento Browniano}
+        \\
+        Sea $(\Omega, \mathcal{F},\mathcal{R})$ un espacio de probabilidad. Para cada $\omega \in \Omega$, suponga que hay una función continua $w(t)$ de $t \ge 0$ que satisface $w(0)=0$
+        y depende de $w$. Las siguientes tres propiedades son equivalentes:
+        \\
+        \begin{enumerate}
+            \item Para toda $0 = t_0 < t_1 < ... < t_n$, los incrementos $w(t_1) = w(t_1) - w(t_0), w(t_2) - w(t_1), ..., w(t_m) - w(t_{m-1})$
+            Son independientes y cada uno de estos incrementos está normalmente distribuído con media (3.3.2) y varianza (3.3.3).
+            \item Para toda $0 = t_0 < t_1 < ... < t_n$ las variables aleatorias $w(t_1), w(t_2), ..., w(t_n)$ tiene distribución normal conjunta con media cero y varianzas
+%        \begin{matrix}
+%                $E[w^2(t_1)]$ & $E[w(t_1) w(t_2)]$ & ... & $E[w(t_1) w(t_m)]$\\
+%                $E[w^2(t_1)]$ & $E[w(t_1) w(t_2)]$ & ... & $E[w(t_1) w(t_m)]$
+%        \end{matrix}
+            \item Para toda $0 = t_0 < t_1 < ... < t_n$ las variables aleatorias $w(t_1), w(t_2), ..., w(t_n)$ tiene la función generadora de momentos. $\mu (u_1, u_2, ..., u_n) = E exp \lbrace u_m  w(t_m) + u_{m-1}  w(t_{m-1}) + u_1 w(t_1)\rbrace
+            = exp \lbrace \frac{1}{2} (u_1 + u_2 + ... + u_m)^2 t_1 + \frac{1}{2} (u_2 + u_3 + ... + u_m)^2 (t_2 - t_1) + ... \frac{1}{2} (u_{m-1} u_m)^2 (t_{m-1} t_{m-2}) + \frac{1}{2} (u^2_m (t_m - t_{m-1})) \rbrace$ ...(3.3.5)
+        \end{enumerate}
+
+        Si y solo si (i), (ii) o (iii) se mantienen, entonces $w(t), z \ge 0$, es un movimiento Browniano.
+
+        \textbf{3.3.3 Filtración para un Movimiento Browniano}
+        Además del movimiento Browniano se necesita una notación para la cantidad de información disponible en cada momento.
+
+        \textbf{Definición 3.3.3} Sea $(\Omega, \mathcal{F},\mathcal{R})$ un espacio de probabilidad en el cual está definido un movimiento Browniano $w(t), t \ge 0$. UNa filtración para el movimiento Browniano es una colección de $\sigma-algebras \mathcal{F}, t \ge 0$, que satisface:
+        \begin{enumerate}
+            \item (La información se acumula) Para $0 \le S \ t$ cada conjunto en $\mathcal{F}(S)$ está también en $\mathcal{F}(t)$.
+            \item (Adaptabilidad) Para cada $t \ge 0$, el movimiento Browniano $w(t)$ en el momento $t$ es $\mathcal{F}(t)-medible$.
+            \item (Independencia de incrementos futuros) Para $0 \le t \le u$ el incremento $w(u) - w(t)$ es independiente de $\mathcal{F}(t)$.
+        \end{enumerate}
+        Sea $\Delta(t), t \ge 0$, un proceso estocástico. Se dice que $\Delta(t)$ es adaptada a la filtración $\mathcal{F}(t)$ si para cada $t \ge 0$, la variable aleatoria $\Delta(t)$ es $\mathcal{F}(t)-medible$.
+
+        \textbf{3.3.4 Propiedades de Martingala para el movimiento Browniano}
+        \textbf{Teorema 3.3.4. El movimiento Browniano es una martingala.}
+        Sea $0 \le S \le t$ dados. Entonces:
+        \\
+        $E[w(t)] \mathcal{F}(s) = E[w(t) -  w(s) + w(s)] \mathcal{F}(s) = E[w(t) - w(s)] \mathcal{F}(s) + E[w(s)] \mathcal{F}(s) = w(s)$
+        \textbf{3.4 Variación cuadrática}
+        Para un movimiento Browniano si se nos da $T > 0$, se toma un paso de tamaño $T/n$ para alguna $n$ grande y se calcula la variación cuadrática a la fecha $T$ con este paso.
+        \\
+        $\sum_{j=0}^{n-1} [\frac{w(j+1) T}{n} - w(\frac{jT}{n})]^2$ ...(3.4.1)
+
+        Se puede evaluar cuando $n \rightarrow \infty$
+        \\
+        Los caminos del movimiento Browniano son especiales ya que su variación cuadrática no es cero.
+
+        \textbf{3.4.3 Volatilidad del Movimiento Browniano geométrico}
+        Sea $\alpha$ y $\sigma > 0$ constantes y defina un movimiento geométrico Browniano.
+        \\
+        $S(t) = S(0) exp \lbrace \alpha W(t) + (\alpha - \frac{1}{2} \sigma^2)t \rbrace$.
+        \\
+        Este modelo de activos de precios usado por Black-Schole-Merton.
+        \\
+        Sea $0 \le T_1 \le T_2$ dados y suponga que observamos $T_1 \le t \le T_2$.
+        Tomamos una partición del intervalo $T_1 = t_0 < t_1 < ... < t_n = T_2$ y observamos un rendimiento "log-normal"
+        \\
+        $log(\frac{S(t_{j+1})}{S(t)}) = \sigma(w(t_{s+1})) - w(t_j) + (\sigma - \frac{1}{2} \sigma^2) (t_{j+1} - t_j)$
+        \\
+        Sobre cada uno de los intervalos $[t_j, t_{j+1}]$ la suma de los cuadrados de los retornos log-normales, algunas veces es llamada la volatilidad realizada, es:
+        \\
+        $\sum_{j=0}^{n-1} (log(\frac{S(t_{j+1})}{S(t_j)}))^2 = \sigma \sum_{j=0}^{n-1} (w(t_j+1) - w(t_j))^2 + (\alpha - \frac{1}{2} \sigma^2) \sum_{j=0}^{n-1} (t_{j+1} - t_j) + 2 \sigma (\alpha - \frac{1}{2} \sigma^2) \sum_{j=0}^{n-1} (w(t_{j+1}) - w(t_j)) (t_{j+1} - t_j)$
+        \\
+        Esto es igual a:
+        \\
+        $\frac{1}{T_2 -T_1} \sum_{j=0}^{n-1} (log (\frac{S(t_{j+1})}{S(t_j)})) \approx \sigma^2$
 \end{document}
