@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1795103566.55409 "/home/daredliuth/Documentos/Calculo-estocastico/Apuntes.tex" "Apuntes.pdf" "Apuntes" 1795103567.51134 0
-  "/home/daredliuth/Documentos/Calculo-estocastico/Apuntes.tex" 1795103566.27751 55778 ac4b9a258b407030d560bdd12f9f32bc ""
+["pdflatex"] 1795702289.75754 "/home/daredliuth/Documentos/cursos/Calculo-estocastico/Apuntes.tex" "Apuntes.pdf" "Apuntes" 1795702290.68397 0
+  "/home/daredliuth/Documentos/cursos/Calculo-estocastico/Apuntes.tex" 1795702288.95625 59827 016614dea929118c81b6de559f529c67 ""
   "/usr/share/texmf-dist/fonts/map/fontname/texfonts.map" 1775415801 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1775415801 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "/usr/share/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1775415801 1324 c910af8c371558dc20f2d7822f66fe64 ""
@@ -40,9 +40,9 @@
   "/usr/share/texmf-dist/web2c/texmf.cnf" 1775415801 43569 fd570f2fa160877d211e859f687312ba ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1795097588 5541339 b32eb00eb34cd5c925a7827d916d9dbd ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1795097456 3765592 7192a6d6bf631ba9408bc794827227e4 ""
-  "Apuntes.aux" 1795103567.34651 1887 8464ed1b28e399a5196f1fa207fb4ed9 "pdflatex"
-  "Apuntes.tex" 1795103566.27751 55778 ac4b9a258b407030d560bdd12f9f32bc ""
-  "Apuntes.toc" 1795103567.35551 1090 f08f2a6c639839ac0b89894face04b03 "pdflatex"
+  "Apuntes.aux" 1795702290.58125 2128 2dd8120f2772d9c4ced2c26fc4db6666 "pdflatex"
+  "Apuntes.tex" 1795702288.95625 59827 016614dea929118c81b6de559f529c67 ""
+  "Apuntes.toc" 1795702290.58425 1249 4f3c232e37fb3b11b592c51bd173bec8 "pdflatex"
   (generated)
   "Apuntes.aux"
   "Apuntes.log"

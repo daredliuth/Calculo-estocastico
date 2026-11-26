@@ -1,7 +1,7 @@
-PWD /home/daredliuth/Documentos/Calculo-estocastico
+PWD /home/daredliuth/Documentos/cursos/Calculo-estocastico
 INPUT /usr/share/texmf-dist/web2c/texmf.cnf
 INPUT /var/lib/texmf/web2c/pdftex/pdflatex.fmt
-INPUT /home/daredliuth/Documentos/Calculo-estocastico/Apuntes.tex
+INPUT /home/daredliuth/Documentos/cursos/Calculo-estocastico/Apuntes.tex
 OUTPUT Apuntes.log
 INPUT /usr/share/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/share/texmf-dist/tex/latex/base/article.cls

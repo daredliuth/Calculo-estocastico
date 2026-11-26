@@ -1130,4 +1130,71 @@
         Esto es igual a:
         \\
         $\frac{1}{T_2 -T_1} \sum_{j=0}^{n-1} (log (\frac{S(t_{j+1})}{S(t_j)})) \approx \sigma^2$
+
+        \section{Clase 10 - Cálculo estocástico}
+        \subsection{4. Cálculo estocástico}
+        \textbf{4.1 Integral de Itô para integrando simple}
+        \\
+        Fijamos un número $T$ y buscamos que tenga sentido en:
+        \\
+        $\int_{0}^{T} \Delta(t) dw(t)$
+        \\
+        Permitimos que el integrando $\Delta(t)$ sea un proceso estocástico adaptado, lo que significa que sea $\mathcal{F}(t)-medible$ para $t \ge 0$.
+        \\
+        EL problema que enfrentamos al darle significado a la integral de Itô es que los caminos del movimiento Browniano no pueden ser diferenciados respecto al tiempo.
+        Si $g(t)$ es una función diferenciable, podemos definir:
+        \\
+        $\int_{0}^{T} \Delta(t) dg(t) = \int_{0}^{T} \Delta(t) g'(t) dt$
+        \\
+        \\
+        \textbf{4.1.1 Construcción de la integral}
+        Se define la integral de Itô para integrandos simples $\Delta(t)$ y entonces se extiende a integrales no simples como un límite de $I(t) = \Delta(t_0) [W(t) - W(t_0)] = \Delta(0) W(t), 0 \le t \le t_1$
+        \\
+        $I(t) = \Delta(0) W(t_1) + \Delta(t_1) [W(t) - W(t_1)], t_1 \le t \le t_2$
+        \\
+        $I(t) = \Delta(0) W(t_1) + \Delta(t_1) [W(t_2) - W(t_1)] + \Delta(t_2)[W(t) - W(t_2)], t_2 \le t \le t_3$,
+        \\
+        y así sucesivamente. En general, si $t_k \le t \le t_k+1$, entonces:
+        \\
+        $I(t) = \sum_{j=0}^{k-1} \Delta(t_j) [W(t_{j+1}) - W(t_i)] + \Delta(tk) [W(t) - W(tk)]$.
+        \\
+        El proceso $I(t)$ es la integral de Itô de un proceso simple $\Delta(t)$, un hecho que se escribe como:
+        \\
+        $I(t) = \int_{0}^{t} \Delta(u) dw(u)$
+        \\
+        \\
+        \textbf{4.22 Propiedades de l aintegral}
+        La integral de Itô está definida como la ganancia obtenida al operar bajo la martingala $W(t)$.
+        \\
+        \textbf{Teorema 4.2.1 La integral de Itô es una martingala}
+        \\
+        Dado que $I(t)$ es una martingala e $I(0) = 0$ tenemos $EI(t) = 0$ para toda $t \ge 0$. La $Var I(t) = E I^2(t)$, una cantidad que puede ser evaluada para la fórmula en el siguiente teorema:
+        \\
+        \textbf{Teorema 4.2.2 Isometría de Itô}
+        \\
+        La integral de Itô satisface
+        \\
+        $E I^2(t) = \int_{0}^{t} \Delta^2(u) du$
+        \\
+        \textbf{Teorema 4.2.3 La variación cuadrática acumulada al tiempo duperior t de la integral de Itô}
+        \\
+        $[I,\hat{I}] = \int_{0}^{t} \Delta^2(u) du$
+        \\
+        Finalmente recuerde que $dw(t) dw(t) = dt$.
+        \\
+        El movimiento Browniano acumula variación cuadrática a una tasa de uno por unidad de tiempo. Es otra forma de escriir $[w,w] = (t) = t, z \ge 0$. La fórmula de la integral de Itô $I(t) = \int_{0}^{t} \Delta(u) dw(u)$
+        puede ser escrita en forma diferencial como $d I(t) = \Delta(t) dw(t)$ y el cuadrado de $I(t)$ acumula variación cuadrática a una tasa $\Delta^2(t)$ por unidad de tiempo.
+        \\
+        \textbf{4.3 La integral de Itô para integrando general}
+        \\
+        \textbf{Teorema 4.3.1}
+        Sea $T$ una constante positiva y sea $\Delta(t), 0 \le t \le T$ un proceso estocástico adaptado. Entonces $I(t) = \int_{0}^{t} \Delta(u) dw(u)$ tiene las siguientes propiedades:
+        \begin{enumerate}
+            \item \textbf{Continuidad:} Como una función de límite de integración superior $t$, los caminos de $I(t)$ son continuos.
+            \item \textbf{Adaptatividad:} Para cada $t, I(t)$ es $\mathcal{F}(t)-medible$.
+            \item \textbf{Linealidad:} Si $I(t) = \int_{0}^{t} \Delta(u) dw(u)$ y $J(t) = \int_{0}^{t}\Gamma(U) dw(u)$, entonces $I(t) \pm J(t) = \int_{0}^{t} (\Delta(u) \pm \Gamma(u)) dw(u)$. Así mismo $cI(t) = \int_{0}^{t} c\Delta(u)dw(u)$.
+            \item \textbf{Martingala:} $I(t)$ es una martingala.
+            \item \textbf{Isometría de Itô:} $E I^2(t) = E \int_{0}^{t} \Delta^2(u) du$.
+            \item \textbf{Variación cuadrática:} $[I,\hat{I}] = \int_{0}^{t} \Delta^2(u) du$.
+        \end{enumerate}
 \end{document}
